@@ -1,4 +1,4 @@
-# tf_work
+# terraform code for static web application using webapp
 
 Terraform for a private web app platform on Azure (South India), with dev and prod environments.
 
